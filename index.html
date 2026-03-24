@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>APP</title>
+        
+        <link rel="stylesheet" href="/static/style/main.css">
+        <!--
+        <link rel="stylesheet" href="{{url_for('static',filename='/style/main.css')}}">-->
+    </head>
+    <body>
+        <h1>Landing page</h1>
+        <p>Welcome</p>
+        <form method="post">
+            {{form.hidden_tag()}}
+            {{form.student_name.label}}{{form.student_name()}}
+            {{form.student_age.label}}{{form.student_age()}}
+            <input type="submit" value="Register">
+
+        </form>
+    </body>
+</html>

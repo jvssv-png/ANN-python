@@ -1,0 +1,6 @@
+{%extends 'main.html'%}
+{%block title%} dashboard page % endblock %}
+{%block content%}dashboard
+% if user.is_authenticated %}
+<a href="{{url_for('logout')}}">logout</a>
+(%endblock%)

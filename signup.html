@@ -1,0 +1,13 @@
+{%extends 'main.html'%}
+(%block title%)
+signup page
+%endblock%}
+{%block content%}
+signup form
+<form method="post">
+    {{form.hidden_tag()}}
+    {{form.username.label}}{{form.username}}
+    {{form.password.label}}{{form.password}}
+    <input type="submit" value="Register">
+    
+</form>
